@@ -1,0 +1,61 @@
+.Sidebar-title{
+    font-weight:bold;
+    margin-bottom:20px;
+
+}
+
+.Sidebar-items{
+    margin-top:10px;
+}
+
+.Sidebar-labelcontainer{
+    display:block;
+    position:relative;
+    padding-left:30px;
+    margin-bottom:5px;
+    cursor:pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select:none;
+    user-select:none;
+
+  
+}
+
+.Sidebar-labelcontainer input{
+    position:absolute;
+    opacity:0;
+    cursor:pointer;
+}
+.checkmark{
+    position:absolute;
+    top:0;
+    left:0;
+    height:15px;
+    width:15px;
+    background-color: #eee;
+    border-radius:50%;
+
+}
+
+.Sidebar-labelcontainer:hover input ~.checkmark{
+    background-color: #ccc;
+
+}
+.Sidebar-labelcontainer input:checked~.checkmark{
+    background-color: #efc9a5;
+
+}
+.checkmark::after{
+    content:"";
+    position:absolute;
+    display:none;
+
+}
+
+
+.line{
+    margin-top:3rem;
+    border-color:#f7f7f7;
+    
+}

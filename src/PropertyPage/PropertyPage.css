@@ -1,0 +1,196 @@
+.property-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+  
+  .property-header {
+    margin-bottom: 2rem;
+  }
+  
+  .property-header h1 {
+    font-size: 2rem;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+  }
+  
+  .property-price {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #4299e1;
+  }
+  
+  .image-gallery {
+    margin-bottom: 2rem;
+  }
+  
+  .main-image {
+    width: 100%;
+    height: 500px;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .thumbnails {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding-bottom: 1rem;
+  }
+  
+  .thumbnail {
+    width: 100px;
+    height: 100px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    overflow: hidden;
+    cursor: pointer;
+    padding: 0;
+    background: none;
+    transition: all 0.2s ease;
+  }
+  
+  .thumbnail.active {
+    border-color: #4299e1;
+  }
+  
+  .thumbnail:hover {
+    transform: translateY(-2px);
+  }
+  
+  .thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .property-quick-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: #f7fafc;
+    border-radius: 8px;
+  }
+  
+  .info-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .info-item .label {
+    font-size: 0.875rem;
+    color: #718096;
+    margin-bottom: 0.5rem;
+  }
+  
+  .info-item .value {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #2d3748;
+  }
+  
+  /* React Tabs Customization */
+  .property-tabs {
+    margin-top: 2rem;
+  }
+  
+  .react-tabs__tab-list {
+    border-bottom: 2px solid #e2e8f0;
+    margin-bottom: 2rem;
+  }
+  
+  .react-tabs__tab {
+    padding: 1rem 2rem;
+    color: #718096;
+    font-weight: 500;
+    border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    transition: all 0.2s ease;
+  }
+  
+  .react-tabs__tab--selected {
+    color: #4299e1;
+    border-bottom-color: #4299e1;
+  }
+  
+  .react-tabs__tab:hover {
+    color: #4299e1;
+  }
+  
+  .description-panel {
+    max-width: 800px;
+  }
+  
+  .description-panel h3 {
+    font-size: 1.25rem;
+    color: #2d3748;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+  }
+  
+  .description-panel p {
+    line-height: 1.6;
+    color: #4a5568;
+    margin-bottom: 1.5rem;
+  }
+  
+  .features-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+  }
+  
+  .features-list li {
+    padding: 0.75rem;
+    background: #f7fafc;
+    border-radius: 4px;
+    color: #4a5568;
+  }
+  
+  .floor-plan-panel img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+  .map-panel {
+    height: 450px;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .property-not-found {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+    font-size: 1.5rem;
+    color: #666;
+    text-align: center;
+    padding: 2rem;
+  }
+  
+  .no-map-available {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 450px;
+    background-color: #f8fafc;
+    border-radius: 8px;
+    color: #666;
+    font-size: 1.1rem;
+  }

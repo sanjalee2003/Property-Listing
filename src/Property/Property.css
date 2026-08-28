@@ -1,0 +1,62 @@
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    margin-left:20rem;
+    margin-top:2rem
+
+}
+
+.card{
+    margin:20px;
+    border:2px solid #ededed;
+    padding:20px;
+    cursor:pointer;
+
+}
+
+.card-image{
+    width:13rem;
+    margin-bottom:1rem;
+    
+}
+
+.card-title{
+    margin-bottom:1rem;
+    color:rgb(89, 93, 98);
+}
+
+.card-price{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    
+}
+
+.favourites-icon{
+    color:red;
+}
+
+.favorites-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+  }
+  
+  .favourites-icon {
+    font-size: 1.5rem;
+    transition: color 0.2s ease;
+  }
+  
+  .favourites-icon:hover {
+    color: #ff4d4d;
+  }
+  
+  /* Property cards dragging styles */
+  .card {
+    cursor: grab;
+  }
+  
+  .card:active {
+    cursor: grabbing;
+  }
